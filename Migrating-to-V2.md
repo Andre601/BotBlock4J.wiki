@@ -1,3 +1,9 @@
+[BotBlock4J]: https://github.com/Nathan-Webb/BotBlock4J
+[Jitpack]: https://jitpack.io
+
+[release]: https://github.com/Andre601/BotBlock4J/releases/latest
+[commits]: https://github.com/Andre601/BotBlock4J/commits/master
+
 Version 2 of BotBlock4J (Just called V2 from now on) is a complete rewrite of the [Original BotBlock4J][BotBlock4J] meaning it breaks a lot of stuff.  
 This page covers those changes and explains how you can switch to the new ones.
 
